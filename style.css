@@ -1,0 +1,180 @@
+/* GENERAL DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f7;
+    color: #1b153d;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background-color: #3a1186;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #93c5fd;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #1e40af;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: rgb(224, 147, 147);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #7a6612;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(110, 5, 5, 0.08);
+}
+
+section h2 {
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+.hero {
+    text-align: center;
+    background-color: #dbeafe;
+    padding: 50px 25px;
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background-color: #1e40af;
+    color: rgb(245, 243, 243);
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #0f172a;
+}
+
+/* LIST */
+
+ul {
+    padding-left: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* INFORMATION CARDS */
+
+.info-card {
+    background-color: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.info-card h3 {
+    color: #3a5dcf;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: #334155;
+}
+
+/* CONTENT PAGE LIST */
+
+section ul li {
+    margin-bottom: 10px;
+}
+
+
+
+/* WEBSITE IMAGES */
+
+.website-image {
+    width: 100%;
+    max-width: 600px;
+    height: 50;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
